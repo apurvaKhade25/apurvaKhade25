@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm a Developer
 
-<!--
-**apurvaKhade25/apurvaKhade25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I’m currently learning and building with **Java, Spring Boot, and Python**.
+🚀 Interested in backend development and real-world project building.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Currently Focused On
+
+* 📚 Data Structures & Algorithms
+* ⚙️ Spring Boot & Backend Development
+* 🌍 Open Source Contributions
+
+---
+
+## 🛠️ Tech Stack
+
+* 💡 Java, Python
+* 🔧 Spring Boot
+* 🗄️ MySQL, Postgresql
+* 🧰 Git, GitHub
+
+---
+
+## 🚀 Projects
+
+* 🌿 Nirvana
+* 🛒 Spring Boot E-commerce Backend
+
+---
+
+🌱 Actively learning, building, and looking to contribute to open source.
+
+
